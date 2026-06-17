@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run vehiclerecognition",
+            "request": "launch",
+            "mainClass": "vehiclerecognition",
+            "cwd": "${workspaceFolder}",
+            "classPaths": [
+                "${workspaceFolder}"
+            ]
+        }
+    ]
+}
